@@ -1022,7 +1022,7 @@ body .menu-page {
   align-items: center;
   padding: 20px;
   background: rgba(10, 25, 19, .85);
-  opacity: 0;
+  opacity: none;
   visibility: hidden;
   transition: opacity .4s ease, visibility .4s ease;
 }
