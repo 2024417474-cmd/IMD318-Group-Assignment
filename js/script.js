@@ -221,3 +221,40 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
+
+
+const popup = document.getElementById("welcome-popup");
+const closeButton = document.getElementById("popup-close");
+const enterButton = document.getElementById("popup-enter");
+
+if (popup && closeButton && enterButton) {
+    const closePopup = () => {
+        popup.classList.remove("show");
+    };
+
+    const popupShown = sessionStorage.getItem("welcomePopupShown");
+
+    if (!popupShown) {
+        setTimeout(() => {
+            popup.classList.add("show");
+        }, 500);
+
+        sessionStorage.setItem("welcomePopupShown", "true");
+    }
+
+    closeButton.addEventListener("click", closePopup);
+    enterButton.addEventListener("click", closePopup);
+
+    popup.addEventListener("click", (event) => {
+        if (event.target === popup) {
+            closePopup();
+        }
+    });
+
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+            closePopup();
+        }
+    });
+}
+
