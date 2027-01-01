@@ -1,0 +1,318 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservations | Rembayung</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="header">
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="index.html" class="logo">
+                REMBAYUNG
+            </a>
+
+            <button class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about-us.html" class="nav-link">About Us</a></li>
+                <li><a href="menu.html" class="nav-link">Our Menu</a></li>
+                <li><a href="news-activities.html" class="nav-link">News &amp; Activities</a></li>
+                <li><a href="reservations.html" class="nav-link nav-link-active" aria-current="page">Reservations</a></li>
+				
+            </ul>
+
+        </nav>
+    </header>
+
+<main id="main">
+
+  <section class="page-hero reservation-hero">
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <p class="eyebrow light">GATHER AROUND THE TABLE</p>
+      <h1>Make a <em>Reservation</em></h1>
+      <p>We look forward to welcoming you.</p>
+    </div>
+  </section>
+
+  <section class="reservation-section">
+    <div class="reservation-details">
+      <p class="eyebrow">YOUR DINING EXPERIENCE</p>
+      <h2>Every gathering<br>begins <em>here.</em></h2>
+      <div class="gold-line"></div>
+      <p>
+        Whether you're planning a family dinner, a special occasion or a meal
+        with friends, reserve a table and make time for good food.
+      </p>
+
+<div class="reservation-info">
+
+    <!-- Location -->
+    <div class="info-block">
+        <div class="info-icon">
+            <i class="fa-solid fa-location-dot"></i>
+        </div>
+
+        <div class="info-content">
+            <h4>LOCATION</h4>
+            <p>
+                Lot 2791, Jalan Daud, Off Jalan Raja Muda Abdul Aziz,
+                Kampung Baru, 50300 Kuala Lumpur.
+            </p>
+        </div>
+    </div>
+
+    <!-- Opening Hours -->
+    <div class="info-block">
+        <div class="info-icon">
+            <i class="fa-regular fa-clock"></i>
+        </div>
+
+        <div class="info-content">
+            <h4>OPENING HOURS</h4>
+
+            <div class="opening-hours">
+                <div class="hours-row">
+                    <span>Monday – Thursday</span>
+                    <span>11:00 AM – 11:00 PM</span>
+                </div>
+
+                <div class="hours-row">
+                    <span>Friday</span>
+                    <span class="closed">Closed</span>
+                </div>
+
+                <div class="hours-row">
+                    <span>Saturday – Sunday</span>
+                    <span>11:00 AM – 11:00 PM</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="info-block">
+        <div class="info-icon">
+            <i class="fa-regular fa-envelope"></i>
+        </div>
+
+        <div class="info-content">
+            <h4>CONTACT</h4>
+            <p>rembayungmy@gmail.com</p>
+        </div>
+    </div>
+
+</div>
+
+      <p class="reservation-note">
+        This is a demonstration reservation form. It does not submit a real booking.
+      </p>
+    </div>
+
+    <div class="reservation-form-wrap">
+      <form class="reservation-form" id="reservationForm">
+        <div class="form-heading">
+          <p class="eyebrow">BOOK YOUR TABLE</p>
+          <h3>Reservation Details</h3>
+        </div>
+
+        <div class="form-row">
+		
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Your name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+60" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required>
+          </div>
+
+          <div class="form-group">
+            <label for="time">Time</label>
+            <select id="time" name="time" required>
+              <option value="">Choose time</option>
+              <option>12:00 PM</option>
+              <option>12:30 PM</option>
+              <option>1:00 PM</option>
+              <option>1:30 PM</option>
+              <option>2:00 PM</option>
+              <option>6:00 PM</option>
+              <option>6:30 PM</option>
+              <option>7:00 PM</option>
+              <option>7:30 PM</option>
+              <option>8:00 PM</option>
+              <option>8:30 PM</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="guests">Number of Guests</label>
+          <select id="guests" name="guests" required>
+            <option value="">Select guests</option>
+            <option value="1">1 Guest</option>
+            <option value="2">2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5">5 Guests</option>
+            <option value="6">6 Guests</option>
+            <option value="7">7 Guests</option>
+            <option value="8">8 Guests</option>
+            <option value="9+">9+ Guests</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="occasion">Occasion (Optional)</label>
+          <select id="occasion" name="occasion">
+            <option value="">Select an occasion</option>
+            <option>Birthday</option>
+            <option>Family Gathering</option>
+            <option>Anniversary</option>
+            <option>Business Dinner</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="requests">Special Requests</label>
+          <textarea id="requests" name="requests" rows="3" placeholder="Dietary requirements or other requests..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-green form-submit">
+          Confirm Reservation Request
+        </button>
+
+        <p class="form-footnote">
+          Demo only. No actual reservation will be created.
+        </p>
+      </form>
+
+      <div class="success-message" id="successMessage" role="status" aria-live="polite">
+        <span class="success-icon">✓</span>
+        <h3>Request Received!</h3>
+        <p id="successText">Your demo reservation request has been submitted.</p>
+        <p class="demo-label">DEMO CONFIRMATION — NOT A REAL BOOKING</p>
+        <button class="btn btn-green" id="newReservation">Make Another Request</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+
+        <div class="footer-top">
+
+
+            
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    REMBAYUNG<span>.</span>
+                </a>
+
+                <p>
+                    A student website concept celebrating Malaysian
+                    food culture, hospitality and shared moments.
+                </p>
+
+            </div>
+
+
+
+           
+            <div class="footer-links">
+
+                <h2>EXPLORE</h2>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="about-us.html">
+                    About
+                </a>
+
+                <a href="menu.html">
+                    Menu
+                </a>
+
+                <a href="news-activities.html">
+                    News &amp; Activities
+                </a>
+
+            </div>
+
+
+
+            
+            <div class="footer-links">
+
+                <h2>GET IN TOUCH</h2>
+
+                <a href="reservations.html">
+                    Contact &amp; Enquiries
+                </a>
+
+                <p>
+                    Address: Lot 2791, Jalan Daud, Off Jalan Raja Muda Abdul Aziz, Kampung Baru, 50300 Kuala Lumpur.
+					Email: rembayungmy@gmail.com
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+
+        
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 Rembayung Website Concept
+            </p>
+
+            <p>
+                Academic prototype · IMD318
+            </p>
+
+          
+
+        </div>
+
+    </footer>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>

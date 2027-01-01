@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rembayung Restaurant | Home</title>
+
+    <!-- CSS berada di luar folder html -->
+    <link rel="stylesheet" href="css/style.css">
+	<style>
+		html{
+			scroll-behavior: smooth;
+			}
+	</style>
+    <!-- JavaScript berada dalam folder javascript -->
+    <script src="js/script.js" defer></script>
+<meta name="description" content="Explore Rembayung, its menu, stories and reservation information.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="index.html" class="logo">
+                REMBAYUNG
+            </a>
+
+            <button class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="nav-link nav-link-active" aria-current="page">Home</a></li>
+                <li><a href="about-us.html" class="nav-link">About Us</a></li>
+                <li><a href="menu.html" class="nav-link">Our Menu</a></li>
+                <li><a href="news-activities.html" class="nav-link">News &amp; Activities</a></li>
+                <li><a href="reservations.html" class="nav-link">Reservations</a></li>
+				
+            </ul>
+
+        </nav>
+    </header>
+
+	
+<!-- Welcome Popup -->
+<div class="welcome-popup" id="welcome-popup">
+    <div class="popup-content">
+
+        <button class="popup-close" id="popup-close"
+                aria-label="Close popup">
+            &times;
+        </button>
+
+        <p class="popup-subtitle">WELCOME TO</p>
+
+        <h2>REMBAYUNG</h2>
+
+        <div class="popup-divider"></div>
+
+        <p class="popup-description">
+            Discover the taste of Malaysian heritage,
+            where traditional flavours meet memorable
+            dining experiences.
+        </p>
+
+        <button class="popup-enter" id="popup-enter">
+            EXPLORE WEBSITE
+        </button>
+
+        <p class="popup-note">
+            A taste of tradition, a moment to remember.
+        </p>
+
+    </div>
+</div>
+
+
+    <a class="skip-link" href="#main">Skip to content</a>
+    <main id="main">
+
+        <section class="hero-section" aria-labelledby="home-title">
+            <div class="hero-content">
+
+                <p class="hero-label">
+                    A Taste of Nature and Tradition
+                </p>
+
+                <h1 class="hero-title" class="typing" id="home-title">
+                    Welcome to Rembayung
+                </h1>
+
+                <p class="hero-description">
+                    Discover a warm dining experience inspired by nature,
+                    tradition and carefully prepared flavours.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="primary-button" href="menu.html">
+                        Explore Our Menu
+                    </a>
+
+                    <a class="secondary-button" href="reservations.html">
+                        Make a Reservation
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="introduction-section">
+            <div class="section-container">
+
+                <p class="section-label">
+                    Our Story
+                </p>
+
+                <h2 class="section-title">
+                    A Memorable Dining Experience
+                </h2>
+
+                <p class="section-description">
+                    Rembayung is a restaurant that brings together
+                    comforting flavours, welcoming service and an elegant
+                    atmosphere for every guest.
+                </p>
+
+            </div>
+        </section>
+
+        <section class="highlights-section">
+            <div class="section-container">
+
+                <p class="section-label">
+                    Why Choose Rembayung
+                </p>
+
+                <h2 class="section-title">
+                    Made with Care, Served with Warmth
+                </h2>
+
+                <div class="highlight-grid">
+
+                    <article class="highlight-card">
+                        <h3 class="highlight-title">
+                            Carefully Selected Ingredients
+                        </h3>
+
+                        <p class="highlight-description">
+                            We select quality ingredients to create
+                            satisfying and memorable dishes.
+                        </p>
+                    </article>
+
+                    <article class="highlight-card">
+                        <h3 class="highlight-title">
+                            Authentic Flavours
+                        </h3>
+
+                        <p class="highlight-description">
+                            Our menu celebrates familiar flavours with
+                            a refined Rembayung touch.
+                        </p>
+                    </article>
+
+                    <article class="highlight-card">
+                        <h3 class="highlight-title">
+                            Welcoming Atmosphere
+                        </h3>
+
+                        <p class="highlight-description">
+                            Enjoy a comfortable setting suitable for
+                            family meals, celebrations and gatherings.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+	
+	
+
+    <footer class="site-footer">
+
+        <div class="footer-top">
+
+
+            
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    REMBAYUNG<span>.</span>
+                </a>
+
+                <p>
+                    A student website concept celebrating Malaysian
+                    food culture, hospitality and shared moments.
+                </p>
+
+            </div>
+
+
+
+            
+            <div class="footer-links">
+
+                <h2>EXPLORE</h2>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="about-us.html">
+                    About
+                </a>
+
+                <a href="menu.html">
+                    Menu
+                </a>
+
+                <a href="news-activities.html">
+                    News &amp; Activities
+                </a>
+
+            </div>
+            
+            <div class="footer-links">
+
+                <h2>GET IN TOUCH</h2>
+
+                <a href="reservations.html">
+                    Contact &amp; Enquiries
+                </a>
+
+                <p>
+                    Address: Lot 2791, Jalan Daud, Off Jalan Raja Muda Abdul Aziz, Kampung Baru, 50300 Kuala Lumpur.
+					Email: rembayungmy@gmail.com
+                </p>
+
+            </div>
+
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 Rembayung Website Concept
+            </p>
+
+            <p>
+                Academic prototype · IMD318
+            </p>
+
+          
+
+        </div>
+
+    </footer>
+
+
+
+  
+    <script src="js/script.js" defer></script>
+
+
+</body>
+</html>

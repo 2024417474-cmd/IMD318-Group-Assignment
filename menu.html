@@ -1,0 +1,912 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Menu | Rembayung</title>
+
+    <meta
+        name="description"
+        content="Food categories, descriptions and prices at Rembayung."
+    >
+
+    <meta name="theme-color" content="#17372d">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+    >
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Skip Navigation -->
+    <a class="skip-link" href="#main">
+        Skip to content
+    </a>
+
+
+    <!-- =================================
+         HEADER / MAIN NAVIGATION
+    ================================== -->
+
+    <header class="site-header">
+
+        <nav class="main-navigation" aria-label="Main navigation">
+
+            <!-- Brand Logo -->
+            <a class="brand-logo" href="index.html">
+                REMBAYUNG
+            </a>
+
+
+            <!-- Mobile Menu Toggle -->
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navigation-list">
+
+                ☰
+
+            </button>
+
+
+            <!-- Navigation List -->
+            <ul class="navigation-list" id="navigation-list">
+
+                <li>
+                    <a class="navigation-link" href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a class="navigation-link" href="about-us.html">
+                        About Us
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        class="navigation-link active-link"
+                        href="menu.html"
+                        aria-current="page">
+
+                        Our Menu
+
+                    </a>
+                </li>
+
+                <li>
+                    <a class="navigation-link" href="news-activities.html">
+                        News &amp; Activities
+                    </a>
+                </li>
+
+                <li>
+                    <a class="navigation-link" href="reservations.html">
+                        Reservations
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =================================
+         MAIN CONTENT
+    ================================== -->
+<section
+            class="page-hero"
+            style="--page-image: url('images/restaurant-interior.jpg')">
+
+            <div class="page-hero-content">
+
+                <p class="eyebrow light">
+                    A JOURNEY THROUGH LOCAL FLAVOURS
+                </p>
+
+                <h1>
+                    Our Menu
+                </h1>
+
+                <p>
+                    Malay village-style dishes, made for sharing.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+   
+
+
+        <!-- =================================
+             MENU FILTERS
+        ================================== -->
+<main id="main" class="menu-page">
+
+
+        
+        <div
+            class="menu-filters"
+            role="group"
+            aria-label="Filter menu by category"
+            hidden>
+
+            <button
+                type="button"
+                data-filter="all"
+                aria-pressed="true">
+
+                All
+
+            </button>
+
+            <button
+                type="button"
+                data-filter="menu-starters"
+                aria-pressed="false">
+
+                Starters
+
+            </button>
+
+            <button
+                type="button"
+                data-filter="menu-mains"
+                aria-pressed="false">
+
+                Meat &amp; Seafood
+
+            </button>
+
+            <button
+                type="button"
+                data-filter="menu-sides"
+                aria-pressed="false">
+
+                Vegetables &amp; Sides
+
+            </button>
+
+            <button
+                type="button"
+                data-filter="menu-desserts"
+                aria-pressed="false">
+
+                Desserts
+
+            </button>
+
+            <button
+                type="button"
+                data-filter="menu-drinks"
+                aria-pressed="false">
+
+                Drinks
+
+            </button>
+
+        </div>
+
+
+        <!-- =================================
+             STARTERS
+        ================================== -->
+
+        <section
+            class="menu-section"
+            id="menu-starters"
+            aria-labelledby="menu-starters-title">
+			
+			
+
+
+            <h2 id="menu-starters-title">
+                Starters
+            </h2>
+			
+
+            <ul class="menu-list">
+			
+
+                <li class="menu-card reveal-card">
+				
+
+                    <img
+                        class="menu-image"
+                        src="images/cucur-udang.jpg"
+                        alt="Prawn fritters on a plate with a bowl of dipping sauce"
+                        width="370"
+                        height="540"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-header">
+
+                        <h3>Cucur Udang</h3>
+
+                        <p class="menu-price">
+                            RM 16.90
+                        </p>
+
+                    </div>
+
+                    <p class="menu-description">
+                        Crispy prawn fritters, ideal for sharing before the meal.
+                    </p>
+
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- =================================
+             MEAT & SEAFOOD
+        ================================== -->
+
+        <section
+            class="menu-section"
+            id="menu-mains"
+            aria-labelledby="menu-mains-title">
+
+            <h2 id="menu-mains-title">
+                Meat &amp; Seafood
+            </h2>
+
+            <ul class="menu-list">
+
+
+                <!-- Ayam Salai -->
+                <li class="menu-card">
+
+                    <img
+                        class="menu-image"
+                        src="images/ayam-salai-masak-lemak-cili-api.jpg"
+                        alt="Smoked chicken in yellow coconut gravy"
+                        width="596"
+                        height="800"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-header">
+
+                        <h3>
+                            Ayam Salai Masak Lemak Cili Api
+                        </h3>
+
+                        <p class="menu-price">
+                            RM 29.90
+                        </p>
+
+                    </div>
+
+                    <p class="menu-description">
+                        Smoked chicken in a spicy, creamy coconut gravy.
+                    </p>
+
+                </li>
+
+
+                <!-- Daging Salai -->
+                <li class="menu-card">
+
+                    <img
+                        class="menu-image"
+                        src="images/daging-salai-masak-lemak-cili-api.jpg"
+                        alt="Smoked beef in yellow coconut gravy"
+                        width="387"
+                        height="516"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-header">
+
+                        <h3>
+                            Daging Salai Masak Lemak Cili Api
+                        </h3>
+
+                        <p class="menu-price">
+                            RM 35.90
+                        </p>
+
+                    </div>
+
+                    <p class="menu-description">
+                        Smoked beef simmered in a spicy coconut gravy.
+                    </p>
+
+                </li>
+
+
+                <!-- Udang Sambal -->
+                <li class="menu-card">
+
+                    <img
+                        class="menu-image"
+                        src="images/udang-sambal-tumis-petai.jpg"
+                        alt="Prawns and petai in red sambal"
+                        width="480"
+                        height="640"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-header">
+
+                        <h3>
+                            Udang Sambal Tumis Petai
+                        </h3>
+
+                        <p class="menu-price">
+                            RM 39.90
+                        </p>
+
+                    </div>
+
+                    <p class="menu-description">
+                        Prawns stir-fried in sambal with petai.
+                    </p>
+
+                </li>
+
+
+                <!-- Ikan Siakap -->
+                <li class="menu-card">
+
+                    <img
+                        class="menu-image"
+                        src="images/ikan-siakap-sambal-berlada.jpg"
+                        alt="Whole fried barramundi topped with red chilli sambal"
+                        width="600"
+                        height="800"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-header">
+
+                        <h3>
+                            Ikan Siakap Sambal Berlada
+                        </h3>
+
+                        <p class="menu-price">
+                            RM 68.90
+                        </p>
+
+                    </div>
+
+                    <p class="menu-description">
+                        Whole barramundi topped with a fiery chilli sambal.
+                    </p>
+
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- =================================
+             VEGETABLES & SIDES
+        ================================== -->
+
+        <section
+            class="menu-section"
+            id="menu-sides"
+            aria-labelledby="menu-sides-title">
+
+            <h2 id="menu-sides-title">
+                Vegetables &amp; Sides
+            </h2>
+
+            <ul class="menu-list">
+
+
+                <!-- Sayur Masak Lemak -->
+                <li class="menu-card">
+
+                    <img
+                        class="menu-image"
+                        src="images/sayur-masak-lemak-putih.jpg"
+                        alt="Bowl of vegetables in white coconut broth"
+                        width="526"
+                        height="800"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-header">
+
+                        <h3>
+                            Sayur Masak Lemak Putih
+                        </h3>
+
+                        <p class="menu-price">
+                            RM 18.90
+                        </p>
+
+                    </div>
+
+                    <p class="menu-description">
+                        Vegetables in a mild white coconut broth.
+                    </p>
+
+                </li>
+
+
+                <!-- Terung Sambal -->
+                <li class="menu-card">
+
+                    <img
+                        class="menu-image"
+                        src="images/terung-masak-sambal-hijau-petai.jpg"
+                        alt="Eggplant in green chilli sambal"
+                        width="559"
+                        height="800"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-header">
+
+                        <h3>
+                            Terung Masak Sambal Hijau Petai
+                        </h3>
+
+                        <p class="menu-price">
+                            RM 17.90
+                        </p>
+
+                    </div>
+
+                    <p class="menu-description">
+                        Eggplant in green chilli sambal with petai.
+                    </p>
+
+                </li>
+
+
+                <!-- Ulam & Sambal -->
+                <li class="menu-card">
+
+                    <img
+                        class="menu-image"
+                        src="images/set-ulam-bersama-sambal-belacan.jpg"
+                        alt="Tray of fresh ulam, grilled fish and sambal belacan"
+                        width="800"
+                        height="640"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-header">
+
+                        <h3>
+                            Ulam &amp; Sambal Belacan
+                        </h3>
+
+                        <p class="menu-price">
+                            RM 12.90
+                        </p>
+
+                    </div>
+
+                    <p class="menu-description">
+                        Fresh raw herbs and vegetables with shrimp paste sambal.
+                    </p>
+
+                </li>
+
+
+                <!-- Telur Dadar -->
+                <li class="menu-card">
+
+                    <img
+                        class="menu-image"
+                        src="images/telur-dadar.jpg"
+                        alt="Golden omelette topped with sliced chilli"
+                        width="600"
+                        height="800"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-header">
+
+                        <h3>
+                            Telur Dadar
+                        </h3>
+
+                        <p class="menu-price">
+                            RM 9.90
+                        </p>
+
+                    </div>
+
+                    <p class="menu-description">
+                        A classic Malay-style omelette.
+                    </p>
+
+                </li>
+
+
+                <!-- Sambal Tempoyak -->
+                <li class="menu-card">
+
+                    <img
+                        class="menu-image"
+                        src="images/sambal-tempoyak.jpg"
+                        alt="Bowl of orange tempoyak sambal"
+                        width="480"
+                        height="640"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-header">
+
+                        <h3>
+                            Sambal Tempoyak
+                        </h3>
+
+                        <p class="menu-price">
+                            RM 4.90
+                        </p>
+
+                    </div>
+
+                    <p class="menu-description">
+                        Sambal made with fermented durian.
+                    </p>
+
+                </li>
+
+
+                <!-- Nasi Putih -->
+                <li class="menu-card">
+
+                    <img
+                        class="menu-image"
+                        src="images/nasi-putih.jpg"
+                        alt="Plate of steamed white rice"
+                        width="800"
+                        height="663"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-header">
+
+                        <h3>
+                            Nasi Putih
+                        </h3>
+
+                        <p class="menu-price">
+                            RM 3.90
+                        </p>
+
+                    </div>
+
+                    <p class="menu-description">
+                        Steamed white rice, per plate.
+                    </p>
+
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- =================================
+             DESSERTS
+        ================================== -->
+
+        <section
+            class="menu-section"
+            id="menu-desserts"
+            aria-labelledby="menu-desserts-title">
+
+            <h2 id="menu-desserts-title">
+                Desserts
+            </h2>
+
+            <ul class="menu-list">
+
+                <li class="menu-card">
+
+                    <img
+                        class="menu-image"
+                        src="images/buah-campur-asam-boi.jpg"
+                        alt="Platter of mixed cut fruit with a halved lime"
+                        width="800"
+                        height="640"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-header">
+
+                        <h3>
+                            Buah Campur Asam Boi
+                        </h3>
+
+                        <p class="menu-price">
+                            RM 22.90
+                        </p>
+
+                    </div>
+
+                    <p class="menu-description">
+                        Mixed fruit tossed with sweet and sour preserved plum.
+                    </p>
+
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- =================================
+             DRINKS
+        ================================== -->
+
+        <section
+            class="menu-section"
+            id="menu-drinks"
+            aria-labelledby="menu-drinks-title">
+
+            <h2 id="menu-drinks-title">
+                Drinks
+            </h2>
+
+            <ul class="menu-list">
+
+
+                <!-- Teh O Limau -->
+                <li class="menu-card">
+
+                    <img
+                        class="menu-image"
+                        src="images/teh-o-limau-ais.jpg"
+                        alt="Glass of iced tea with lime"
+                        width="447"
+                        height="447"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-header">
+
+                        <h3>
+                            Teh O Limau Ais
+                        </h3>
+
+                        <p class="menu-price">
+                            RM 6.90
+                        </p>
+
+                    </div>
+
+                    <p class="menu-description">
+                        Iced black tea with lime.
+                    </p>
+
+                </li>
+
+
+                <!-- Sirap Selasih -->
+                <li class="menu-card">
+
+                    <img
+                        class="menu-image"
+                        src="images/sirap-selasih-ais.jpg"
+                        alt="Jar mug of iced rose syrup drink"
+                        width="517"
+                        height="593"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-header">
+
+                        <h3>
+                            Sirap Selasih Ais
+                        </h3>
+
+                        <p class="menu-price">
+                            RM 4.90
+                        </p>
+
+                    </div>
+
+                    <p class="menu-description">
+                        Iced rose syrup with basil seeds.
+                    </p>
+
+                </li>
+
+
+                <!-- Jus Oren -->
+                <li class="menu-card">
+
+                    <img
+                        class="menu-image"
+                        src="images/jus-oren.jpg"
+                        alt="Glass of orange juice with fruit around it"
+                        width="700"
+                        height="467"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-header">
+
+                        <h3>
+                            Jus Oren
+                        </h3>
+
+                        <p class="menu-price">
+                            RM 14.90
+                        </p>
+
+                    </div>
+
+                    <p class="menu-description">
+                        Orange juice.
+                    </p>
+
+                </li>
+
+
+                <!-- Air Kosong -->
+                <li class="menu-card">
+
+                    <img
+                        class="menu-image"
+                        src="images/air-kosong-ais.jpg"
+                        alt="Glass of iced water with a red straw"
+                        width="452"
+                        height="678"
+                        loading="lazy"
+                    >
+
+                    <div class="menu-card-header">
+
+                        <h3>
+                            Air Kosong Ais
+                        </h3>
+
+                        <p class="menu-price">
+                            RM 0.50
+                        </p>
+
+                    </div>
+
+                    <p class="menu-description">
+                        Iced plain water.
+                    </p>
+
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- Menu Note -->
+        <p class="menu-note">
+            Prices are for reference only, a service charge may apply.
+        </p>
+
+
+    </main>
+
+
+    <!-- =================================
+         FOOTER
+    ================================== -->
+
+    <footer class="site-footer">
+
+        <div class="footer-top">
+
+
+            <!-- FOOTER BRAND -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    REMBAYUNG<span>.</span>
+                </a>
+
+                <p>
+                    A student website concept celebrating Malaysian
+                    food culture, hospitality and shared moments.
+                </p>
+
+            </div>
+
+
+
+            <!-- FOOTER EXPLORE -->
+            <div class="footer-links">
+
+                <h2>EXPLORE</h2>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="about-us.html">
+                    About
+                </a>
+
+                <a href="menu.html">
+                    Menu
+                </a>
+
+                <a href="news-activities.html">
+                    News &amp; Activities
+                </a>
+
+            </div>
+
+
+
+            <!-- FOOTER CONTACT -->
+            <div class="footer-links">
+
+                <h2>GET IN TOUCH</h2>
+
+                <a href="reservations.html">
+                    Contact &amp; Enquiries
+                </a>
+
+                <p>
+                    Address: Lot 2791, Jalan Daud, Off Jalan Raja Muda Abdul Aziz, Kampung Baru, 50300 Kuala Lumpur.
+					Email: rembayungmy@gmail.com
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 Rembayung Website Concept
+            </p>
+
+            <p>
+                Academic prototype · IMD318
+            </p>
+
+          
+
+        </div>
+
+    </footer>
+
+
+    <!-- Main JavaScript -->
+    <script src="js/script.js" defer></script>
+
+</body>
+
+</html>
