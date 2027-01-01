@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,22 +7,21 @@
 
     <title>Rembayung Restaurant | Home</title>
 
-    <!-- CSS berada di luar folder html -->
+    <meta name="description" content="Explore Rembayung, its menu, stories and reservation information.">
+
     <link rel="stylesheet" href="css/style.css">
-	<style>
-		html{
-			scroll-behavior: smooth;
-			}
-	</style>
-    <!-- JavaScript berada dalam folder javascript -->
-    <script src="js/script.js" defer></script>
-<meta name="description" content="Explore Rembayung, its menu, stories and reservation information.">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="header">
         <nav class="navbar" aria-label="Main navigation">
@@ -30,71 +30,101 @@
                 REMBAYUNG
             </a>
 
-            <button class="menu-toggle"
-                    id="menu-toggle"
-                    aria-label="Open navigation"
-                    aria-expanded="false"
-                    aria-controls="nav-links">
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-links">
                 ☰
             </button>
 
             <ul class="nav-links" id="nav-links">
-                <li><a href="index.html" class="nav-link nav-link-active" aria-current="page">Home</a></li>
-                <li><a href="about-us.html" class="nav-link">About Us</a></li>
-                <li><a href="menu.html" class="nav-link">Our Menu</a></li>
-                <li><a href="news-activities.html" class="nav-link">News &amp; Activities</a></li>
-                <li><a href="reservations.html" class="nav-link">Reservations</a></li>
-				
+                <li>
+                    <a href="index.html" class="nav-link nav-link-active" aria-current="page">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about-us.html" class="nav-link">
+                        About Us
+                    </a>
+                </li>
+
+                <li>
+                    <a href="menu.html" class="nav-link">
+                        Our Menu
+                    </a>
+                </li>
+
+                <li>
+                    <a href="news-activities.html" class="nav-link">
+                        News &amp; Activities
+                    </a>
+                </li>
+
+                <li>
+                    <a href="reservations.html" class="nav-link">
+                        Reservations
+                    </a>
+                </li>
             </ul>
 
         </nav>
     </header>
 
-	
-<!-- Welcome Popup -->
-<div class="welcome-popup" id="welcome-popup">
-    <div class="popup-content">
+    <div class="welcome-popup" id="welcome-popup">
+        <div class="popup-content">
 
-        <button class="popup-close" id="popup-close"
+            <button
+                class="popup-close"
+                id="popup-close"
+                type="button"
                 aria-label="Close popup">
-            &times;
-        </button>
+                &times;
+            </button>
 
-        <p class="popup-subtitle">WELCOME TO</p>
+            <p class="popup-subtitle">
+                WELCOME TO
+            </p>
 
-        <h2>REMBAYUNG</h2>
+            <h2>REMBAYUNG</h2>
 
-        <div class="popup-divider"></div>
+            <div class="popup-divider"></div>
 
-        <p class="popup-description">
-            Discover the taste of Malaysian heritage,
-            where traditional flavours meet memorable
-            dining experiences.
-        </p>
+            <p class="popup-description">
+                Discover the taste of Malaysian heritage,
+                where traditional flavours meet memorable
+                dining experiences.
+            </p>
 
-        <button class="popup-enter" id="popup-enter">
-            EXPLORE WEBSITE
-        </button>
+            <button
+                class="popup-enter"
+                id="popup-enter"
+                type="button">
+                EXPLORE WEBSITE
+            </button>
 
-        <p class="popup-note">
-            A taste of tradition, a moment to remember.
-        </p>
+            <p class="popup-note">
+                A taste of tradition, a moment to remember.
+            </p>
 
+        </div>
     </div>
-</div>
 
-
-    <a class="skip-link" href="#main">Skip to content</a>
     <main id="main">
 
         <section class="hero-section" aria-labelledby="home-title">
+
             <div class="hero-content">
 
                 <p class="hero-label">
                     A Taste of Nature and Tradition
                 </p>
 
-                <h1 class="hero-title" class="typing" id="home-title">
+                <h1 class="hero-title typing" id="home-title">
                     Welcome to Rembayung
                 </h1>
 
@@ -104,6 +134,7 @@
                 </p>
 
                 <div class="hero-actions">
+
                     <a class="primary-button" href="menu.html">
                         Explore Our Menu
                     </a>
@@ -111,12 +142,15 @@
                     <a class="secondary-button" href="reservations.html">
                         Make a Reservation
                     </a>
+
                 </div>
 
             </div>
+
         </section>
 
         <section class="introduction-section">
+
             <div class="section-container">
 
                 <p class="section-label">
@@ -134,9 +168,11 @@
                 </p>
 
             </div>
+
         </section>
 
         <section class="highlights-section">
+
             <div class="section-container">
 
                 <p class="section-label">
@@ -149,7 +185,8 @@
 
                 <div class="highlight-grid">
 
-                    <article class="highlight-card">
+                    <article class="highlight-card reveal-card">
+
                         <h3 class="highlight-title">
                             Carefully Selected Ingredients
                         </h3>
@@ -158,9 +195,11 @@
                             We select quality ingredients to create
                             satisfying and memorable dishes.
                         </p>
+
                     </article>
 
-                    <article class="highlight-card">
+                    <article class="highlight-card reveal-card">
+
                         <h3 class="highlight-title">
                             Authentic Flavours
                         </h3>
@@ -169,9 +208,11 @@
                             Our menu celebrates familiar flavours with
                             a refined Rembayung touch.
                         </p>
+
                     </article>
 
-                    <article class="highlight-card">
+                    <article class="highlight-card reveal-card">
+
                         <h3 class="highlight-title">
                             Welcoming Atmosphere
                         </h3>
@@ -180,22 +221,21 @@
                             Enjoy a comfortable setting suitable for
                             family meals, celebrations and gatherings.
                         </p>
+
                     </article>
 
                 </div>
+
             </div>
+
         </section>
 
     </main>
-	
-	
 
     <footer class="site-footer">
 
         <div class="footer-top">
 
-
-            
             <div class="footer-brand">
 
                 <a href="index.html" class="footer-logo">
@@ -209,9 +249,6 @@
 
             </div>
 
-
-
-            
             <div class="footer-links">
 
                 <h2>EXPLORE</h2>
@@ -233,7 +270,7 @@
                 </a>
 
             </div>
-            
+
             <div class="footer-links">
 
                 <h2>GET IN TOUCH</h2>
@@ -244,11 +281,13 @@
 
                 <p>
                     Address: Lot 2791, Jalan Daud, Off Jalan Raja Muda Abdul Aziz, Kampung Baru, 50300 Kuala Lumpur.
-					Email: rembayungmy@gmail.com
+                </p>
+
+                <p>
+                    Email: rembayungmy@gmail.com
                 </p>
 
             </div>
-
 
         </div>
 
@@ -262,17 +301,13 @@
                 Academic prototype · IMD318
             </p>
 
-          
+            <p>
+                This website is developed for academic assignment purposes only and is not the official Rembayung website.
+            </p>
 
         </div>
 
     </footer>
-
-
-
-  
-    
-
 
 </body>
 </html>
